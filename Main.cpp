@@ -82,7 +82,7 @@ int main() {
   int choice = 0;
   string flush;
   
-  while (true) {
+  while (true) {  //validates integar input of 1, 2, or 3
       cout << endl << " Enter a 1, 2, or 3: ";
       
       if (!(cin >> choice) || (choice < 1 || choice > 3)) {
@@ -98,7 +98,7 @@ int main() {
           continue;
       }
     break;
-    cin.ignore();
+    cin.ignore(); //clears newline
   }
   switch (choice) {
   case 1:{ //Horror
@@ -169,8 +169,6 @@ int main() {
       cout << "Invalid choice. Your adventure is going nowhwere if you keep this up." << endl;
     break;
     }
-
-
 
   cout<< " --- The End --- " << endl;
   return 0;
