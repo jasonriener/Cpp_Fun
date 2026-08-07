@@ -1,0 +1,44 @@
+Enter a name: Bill
+Enter a place: sin city
+Enter a noun: cookie
+Enter another noun: rock
+Enter an adjective: tall
+Enter another adjective: old
+Enter a present tense verb: fight
+Enter a past tense verb: tickeled
+Enter an adverb: bravely
+
+ Select your adventure! 
+     1. Horror 
+     2. Sci-fi 
+     3. Western 
+
+ Enter a 1, 2, or 3: 5
+
+
+ Invalid choice. Your adventure will go nowhwere if you keep this up!
+
+
+ Select your adventure!
+      1. Horror
+      2. Sci-fi
+      3. Western
+
+ Enter a 1, 2, or 3: h
+
+
+ Invalid choice. Your adventure will go nowhwere if you keep this up!
+
+
+ Select your adventure!
+      1. Horror
+      2. Sci-fi
+      3. Western
+
+ Enter a 1, 2, or 3: 3
+ Bill rode into Sin city on a tall horse named "cookie".
+ The sheriff claimed someone had tickeled the saloon last night.
+ The dusty streets were lined with old buildings.
+ A tumbleweed rolled past a rock as Bill prepared to fight bravely.
+ The showdown was about to begin.....
+ --- The End ---
