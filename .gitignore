@@ -1,0 +1,12 @@
+# Compiled binaries and build artifacts
+*.exe
+*.o
+*.obj
+*.out
+a.out
+
+# Build directories
+build/
+[Bb]in/
+[Dd]ebug/
+[Rr]elease/
